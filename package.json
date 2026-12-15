@@ -1,0 +1,25 @@
+{
+  "name": "mayun-kline-life",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the stock-terminal motion piece, retold with Jack Ma's life as a yearly K-line",
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MayunKlineLife out/mayun-kline-life.mp4",
+    "still": "remotion still src/index.ts MayunKlineLife out/still.png",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "typescript": "5.9.3"
+  }
+}
